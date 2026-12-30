@@ -146,7 +146,8 @@ u { text-decoration: none; background: linear-gradient(var(--blue), var(--blue))
 
 /* Projects */
 main > section { overflow-x: clip; }
-.projects, .toolkit, .record { padding: clamp(4.5rem, 9vw, 7.5rem) var(--gutter) 0; }
+/* The space between sections is for scrolling. A link to a section skips most of it and lands near the heading. */
+.projects, .toolkit, .record { --gap: 5rem; padding: var(--gap) var(--gutter) 0; scroll-margin-top: calc(2rem - var(--gap)); }
 .heading { display: grid; gap: 1rem; margin-bottom: 2.75rem; }
 .heading > p { max-width: 32em; }
 .exhibit { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 3.5rem clamp(2.25rem, 5vw, 5.25rem); align-items: center; padding: clamp(3rem, 6vw, 5.25rem) 0; border-top: 1px solid var(--ink); }
@@ -280,7 +281,7 @@ main > section { overflow-x: clip; }
 .record em { color: var(--soft); text-align: right; }
 
 /* Contact */
-.contact { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 8fr); gap: 2rem; align-items: center; margin-top: clamp(4.5rem, 9vw, 7.5rem); padding: 3.5rem var(--gutter); border-top: 1px solid var(--ink); }
+.contact { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 8fr); gap: 2rem; align-items: center; margin-top: 5rem; padding: 3.5rem var(--gutter); scroll-margin-top: calc(2rem - 3.5rem); border-top: 1px solid var(--ink); }
 .contact .copy { gap: 1.125rem; }
 .mail { display: flex; align-items: center; gap: .75rem; }
 .mail a { font-size: 1.5625rem; line-height: 1.2; }
